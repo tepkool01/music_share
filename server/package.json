@@ -9,7 +9,7 @@
     "serve": "nodemon src/musicServer.js"
   },
   "dependencies": {
-    "socket.io": "^4.4.0"
+    "socket.io": "^4.8.4"
   },
   "devDependencies": {
     "nodemon": "^2.0.15"
