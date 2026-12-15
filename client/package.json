@@ -32,6 +32,12 @@
   ],
   "resolutions": {
     "**/@vue/component-compiler-utils/postcss": "8.5.35",
-    "**/sockjs/websocket-driver": "0.8.3"
+    "**/sockjs/websocket-driver": "0.8.3",
+    "**/copy-webpack-plugin/serialize-javascript": "7.1.5",
+    "**/css-minimizer-webpack-plugin/serialize-javascript": "7.1.5",
+    "**/webpack-dev-server/webpack-dev-middleware": "7.4.6"
+  },
+  "engines": {
+    "node": "^22.0.0 || ^24.0.0"
   }
 }
